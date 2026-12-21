@@ -9,7 +9,8 @@ def route(path):
     if path == "/health":
         return 200, {"status": "ok"}
 
-    # TODO: 为 /orders/1 增加一个分支，具体要求见 README.md
+    if path == "/orders/1":
+        return 200, {"order_id": 1, "status": "created"}
 
     return 404, {"error": "not found"}
 
